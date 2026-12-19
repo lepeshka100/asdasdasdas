@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "spearswap",
+	"version": "${version}",
+	"name": "Spear Swap",
+	"description": "Client mod: on every attack swaps to a spear in your hotbar for the hit, then swaps back. Menu: /spearswap",
+	"authors": ["you"],
+	"license": "CC0-1.0",
+	"icon": "assets/spearswap/icon.png",
+	"environment": "client",
+	"entrypoints": { "client": ["com.example.spearswap.SpearSwapMod"] },
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
